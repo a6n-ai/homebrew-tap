@@ -1,6 +1,6 @@
 cask "rays" do
-  version "0.1.33"
-  sha256 "3c43aa77b96bcb0b1d20665d219da7ab3bdfbec16f0bba63874f566963d5cf80"
+  version "0.1.34"
+  sha256 "dab9fe240d65bae2be642d1c40d443fe1aff4c5fb11bd8bf102c3ae8e6af2e82"
 
   # Through rays.a6n.ai, which counts the download and redirects to the GitHub release.
   url "https://rays.a6n.ai/download/Rays-#{version}.zip?src=brew"
